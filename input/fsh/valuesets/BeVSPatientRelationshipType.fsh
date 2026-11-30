@@ -22,28 +22,28 @@ Description: "Describes the patient relationship type (the relation between the 
     
 *   The HL7 International IPS implementation guides incorporate SNOMED CT®, used by permission of the International Health Terminology Standards Development Organisation, trading as SNOMED International. SNOMED CT was originally created by the College of American Pathologists. SNOMED CT is a registered trademark of the International Health Terminology Standards Development Organisation, all rights reserved. Implementers of SNOMED CT should review [usage terms](https://www.snomed.org/get-snomed) or directly contact SNOMED International: info@snomed.org
 """
-* include $sct#444191003
-* include $sct#444304005
-* include $sct#444295003
-* include $sct#444148008
-* include $sct#444055008
-* include $sct#444294004
-* include $sct#767308003
-* include $sct#444193000
-* include $sct#444301002
-* include $sct#444053001
-* include $sct#444241008
-* include $sct#444303004
-* include $sct#444302009
-* include $sct#444194006
-* include $sct#444243006
-* include $sct#444242001
-* include $sct#444293005
-* include $sct#444244000
-* include $sct#444292000
-* include $sct#444054007
-* include $sct#444192005
-* include $sct#739683002
-* include $sct#699111006
-* include $sct#444052006
-* include $sct#410604004
+* include $sct#25211005 "Aunt"
+* include $sct#27733009 "Sister"
+* include $sct#66839005 "Father"
+* include $sct#303071001 "Person in the family"
+* include $sct#38048003 "Uncle"
+* include $sct#40683002 "Parent"
+* include $sct#1236822007 "Second degree female blood relative"
+* include $sct#125678001 "First degree blood relative"
+* include $sct#72705000 "Mother"
+* include $sct#127849001 "Husband"
+* include $sct#65616008 "Son"
+* include $sct#70924004 "Brother"
+* include $sct#375005 "Sibling"
+* include $sct#66089001 "Daughter"
+* include $sct#394857004 "Maternal grandfather"
+* include $sct#38312007 "Grandparent"
+* include $sct#394858009 "Paternal grandmother"
+* include $sct#394859001 "Maternal grandmother"
+* include $sct#394856008 "Paternal grandfather"
+* include $sct#127850001 "Wife"
+* include $sct#67822003 "Child"
+* include $sct#133931009 "Infant"
+* include $sct#699110007 "Second degree blood relative"
+* include $sct#127848009 "Spouse"
+* include $sct#410604004 "Subject of record"
