@@ -240,6 +240,6 @@ resources:
     description: Belgian Provenance
   RelatedPerson/relatedperson:
     name: relatedperson
-    description: Related Person, but with Belgium specific value set
+    description: Belgian RelatedPerson (aunt of the patient)
 
 
