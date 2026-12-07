@@ -8,5 +8,5 @@ Description: "Belgian federal profile for a person related to the patient, such 
 * patient only Reference(BePatient)
 * patient ^short = "The patient this person is related to"
 * relationship MS
-* relationship from BeVSRelatedPersonRelationship (extensible)
+* relationship from BeVSPatientRelationshipType (extensible)
 * relationship ^short = "The relationship of this person to the patient (e.g. mother, aunt, spouse)"

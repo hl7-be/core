@@ -4,4 +4,4 @@ Description: "A person related to the patient, such as a family member or an inf
 * ^extension[http://hl7.org/fhir/tools/StructureDefinition/logical-target].valueBoolean = true
 * patient 1..1 Reference(BeModelPatient) "The patient this person is related to"
 * relationship 0..* CodeableConcept "The relationship of this person to the patient (e.g. mother, aunt, spouse)"
-* relationship from BeVSRelatedPersonRelationship (extensible)
+* relationship from BeVSPatientRelationshipType (extensible)
