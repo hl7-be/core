@@ -1,7 +1,7 @@
 ValueSet: BeVSPatientRelationshipType
 Id: be-vs-patient-relationship-type
 Title: "BeVSPatientRelationshipType"
-Description: "Describes the patient relationship type (the relation between the patient and the person implied). First version, for the immediate needs of the allergy CareSet: the codes of VS_RelatedPerson v0.1 of the CareSet BeRelatedPersonBasic (hl7-be/core#171)."
+Description: "Describes the patient relationship type (the relation between the patient and the person implied)."
 * ^version = "1.0.0"
 * ^status = #draft
 * ^date = "2021-01-10T10:59:49+00:00"
@@ -22,68 +22,68 @@ Description: "Describes the patient relationship type (the relation between the 
     
 *   The HL7 International IPS implementation guides incorporate SNOMED CT®, used by permission of the International Health Terminology Standards Development Organisation, trading as SNOMED International. SNOMED CT was originally created by the College of American Pathologists. SNOMED CT is a registered trademark of the International Health Terminology Standards Development Organisation, all rights reserved. Implementers of SNOMED CT should review [usage terms](https://www.snomed.org/get-snomed) or directly contact SNOMED International: info@snomed.org
 """
-* $sct#40683002 "Parent"
-* $sct#66839005 "Father"
-* $sct#72705000 "Mother"
-* $sct#41953004 "Adoptive parent"
-* $sct#609005 "Adoptive father"
-* $sct#21464003 "Adoptive mother"
-* $sct#90921004 "Foster parent"
-* $sct#8458002 "Foster father"
-* $sct#38265003 "Foster mother"
-* $sct#74128007 "Stepparent"
-* $sct#30578000 "Stepfather"
-* $sct#65412001 "Stepmother"
-* $sct#262043009 "Partner in relationship"
-* $sct#127848009 "Spouse"
-* $sct#127850001 "Wife"
-* $sct#127849001 "Husband"
-* $sct#67822003 "Child"
-* $sct#65616008 "Son"
-* $sct#66089001 "Daughter"
-* $sct#393547004 "Adopted child"
-* $sct#394560000 "Adopted son"
-* $sct#393549001 "Adopted daughter"
-* $sct#39062003 "Foster child"
-* $sct#12241003 "Foster son"
-* $sct#31831004 "Foster daughter"
-* $sct#86764008 "Stepchild"
-* $sct#8674003 "Stepson"
-* $sct#22573006 "Stepdaughter"
-* $sct#375005 "Sibling"
-* $sct#70924004 "Brother"
-* $sct#27733009 "Sister"
-* $sct#88510002 "Stepsibling"
-* $sct#76087000 "Stepbrother"
-* $sct#46363003 "Stepsister"
-* $sct#21093007 "Half-sibling"
-* $sct#45929001 "Half-brother"
-* $sct#2272004 "Half-sister"
-* $sct#38312007 "Grandparent"
-* $sct#34871008 "Grandfather"
-* $sct#113157001 "Grandmother"
-* $sct#86372007 "Grandchild"
-* $sct#70578009 "Grandson"
-* $sct#44181008 "Granddaughter"
-* $sct#72012000 "Great grandchild"
-* $sct#394566006 "Great grandson"
-* $sct#394567002 "Great granddaughter"
-* $sct#38048003 "Uncle"
-* $sct#25211005 "Aunt"
-* $sct#83559000 "Nephew"
-* $sct#34581001 "Niece"
-* $sct#5161000124101 "Parent in-law"
-* $sct#5171000124108 "Father-in-law"
-* $sct#5181000124106 "Mother-in-law"
-* $sct#1258960001 "Son-in-law"
-* $sct#1258961002 "Daughter-in-law"
-* $sct#1300179009 "Brother-in-law"
-* $sct#1300180007 "Sister-in-law"
-* $sct#303071001 "Person in the family"
-* $sct#106304008 "Teacher"
-* $sct#158762005 "Solicitor"
-* $sct#307789005 "Advocate - legal"
-* $sct#394571004 "Employer"
-* $sct#427568008 "Neighbor"
-* $sct#113163005 "Friend"
-* $sct#58626002 "Legal guardian"
+* include $sct#40683002
+* include $sct#66839005
+* include $sct#72705000
+* include $sct#41953004
+* include $sct#609005
+* include $sct#21464003
+* include $sct#90921004
+* include $sct#8458002
+* include $sct#38265003
+* include $sct#74128007
+* include $sct#30578000
+* include $sct#65412001
+* include $sct#262043009
+* include $sct#127848009
+* include $sct#127850001
+* include $sct#127849001
+* include $sct#67822003
+* include $sct#65616008
+* include $sct#66089001
+* include $sct#393547004
+* include $sct#394560000
+* include $sct#393549001
+* include $sct#39062003
+* include $sct#12241003
+* include $sct#31831004
+* include $sct#86764008
+* include $sct#8674003
+* include $sct#22573006
+* include $sct#375005
+* include $sct#70924004
+* include $sct#27733009
+* include $sct#88510002
+* include $sct#76087000
+* include $sct#46363003
+* include $sct#21093007
+* include $sct#45929001
+* include $sct#2272004
+* include $sct#38312007
+* include $sct#34871008
+* include $sct#113157001
+* include $sct#86372007
+* include $sct#70578009
+* include $sct#44181008
+* include $sct#72012000
+* include $sct#394566006
+* include $sct#394567002
+* include $sct#38048003
+* include $sct#25211005
+* include $sct#83559000
+* include $sct#34581001
+* include $sct#5161000124101
+* include $sct#5171000124108
+* include $sct#5181000124106
+* include $sct#1258960001
+* include $sct#1258961002
+* include $sct#1300179009
+* include $sct#1300180007
+* include $sct#303071001
+* include $sct#106304008
+* include $sct#158762005
+* include $sct#307789005
+* include $sct#394571004
+* include $sct#427568008
+* include $sct#113163005
+* include $sct#58626002
