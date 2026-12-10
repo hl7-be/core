@@ -41,7 +41,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 Unless otherwise stated, the following criteria apply to elements marked as "Must Support" in this Implementation Guide:
 
-##### For technical profiles
+#### For technical profiles
 
 **Systems supporting the profile MUST NOT ignore the field.**
 
@@ -60,7 +60,7 @@ Unless otherwise stated, the following criteria apply to elements marked as "Mus
 
 
 
-##### For Logical Models
+#### For Logical Models
 
 * **Functional Analysis MUST consider the data element as defined** 
 
