@@ -80,10 +80,7 @@ Description: "Describes the patient relationship type (the relation between the 
 * include $sct#1300179009
 * include $sct#1300180007
 * include $sct#303071001
-* include $sct#106304008
-* include $sct#158762005
-* include $sct#307789005
-* include $sct#394571004
 * include $sct#427568008
 * include $sct#113163005
 * include $sct#58626002
+* include $sct#133932002
