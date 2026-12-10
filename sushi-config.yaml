@@ -16,8 +16,8 @@ title: "eHealth Platform Federal Core Profiles"
 description: "eHealth Platform Federal Core Profiles"
 status: active
 license: CC0-1.0
-date: 2026-08-21
-version: 2.2.0
+date: 2026-12-11
+version: 2.3.0
 
 # Although fhirVersions is 0..* in the ImplementationGuide resource
 # it can be a single item OR and array here (but so far SUSHI only
@@ -163,15 +163,15 @@ menu:
   Home: index.md
   Guidance: guidance.html
   Conventions: conventions.html
-  Artifacts:
-    Logical Models: artifacts.html#structures-logical-models
-    Profiles: artifacts.html#structures-resource-profiles
-    Data Types: artifacts.html#structures-data-type-profiles
-    Extensions: artifacts.html#structures-extension-definitions
-    Value Sets: artifacts.html#terminology-value-sets
-    Code Systems: artifacts.html#terminology-code-systems
-    Naming Systems: artifacts.html#terminology-naming-systems
-    Examples: artifacts.html#example-example-instances
+  Artifacts: artifacts.html
+    #Logical Models: artifacts.html#structures-logical-models
+    #Profiles: artifacts.html#structures-resource-profiles
+    #Data Types: artifacts.html#structures-data-type-profiles
+    #Extensions: artifacts.html#structures-extension-definitions
+    #Value Sets: artifacts.html#terminology-value-sets
+    #Code Systems: artifacts.html#terminology-code-systems
+    #Naming Systems: artifacts.html#terminology-naming-systems
+    #Examples: artifacts.html#example-example-instances
   Downloads: downloads.html
   Changes: changes.html
   History: https://www.ehealth.fgov.be/standards/fhir/core/history.html
@@ -205,6 +205,9 @@ parameters:
   excludettl: true
   path-expansion-params: ../../Parameters-terminology-expansion.json
   ipa-comparison: "{last}" # "{current}" | "{last}"
+  auto-oid-root: 2.16.840.1.113883.4.642.40.200.1
+  globals-in-artifacts: true
+  term-params-in-artifacts: true
 
   
 resources:
